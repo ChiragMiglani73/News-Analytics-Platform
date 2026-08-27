@@ -306,14 +306,4 @@ Here’s a quick snapshot of what powers **DEMO.crazy**:
 
 
 
-
-## Authors
-
-This project was developed with ❤️ for The Gen AI Exchange Hackathon by:
-- [@ayshthkr (Ayush Thakur)](https://github.com/ayshthkr) - Team Leader
-- [@errorui (Raj Raman)](https://github.com/errorui) - Backend, DX & ML dev
-- [@ChiragMiglani73 (Chirag Miglani)](https://github.com/ChiragMiglani73) - Frontend(Website) & UI/UX
-- [@suryansh9mar (Suryansh)](https://github.com/suryansh9mar) - Frontend(Mobile App) & UI/UX
-- [@Sidhanth-Mandal (Sidhanth)](https://github.com/Sidhanth-Mandal) - ML(Bias Gen)
-# News-Analytics-Platform
 # News-Analytics-Platform
